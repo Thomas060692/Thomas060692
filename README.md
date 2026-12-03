@@ -98,7 +98,7 @@
   </td>
     <td>
 
-   - [ ] <code>Angular</code>
+   - [x] <code>Angular</code>
       
    </td>
    <td>
