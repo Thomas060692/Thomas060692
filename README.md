@@ -97,8 +97,8 @@
   
   </td>
     <td>
-      
-   - [ ]  <code>Bootstrap</code>
+
+   - [ ] <code>Angular</code>
       
    </td>
    <td>
@@ -183,7 +183,7 @@
   </td>
   <td>
 
-  - [ ] <code>Angular</code>
+  - [ ]  <code>Bootstrap</code>
       
     </td>
     <td>
