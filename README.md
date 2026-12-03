@@ -134,13 +134,13 @@
 
   <tr>
     <td>
-      
-  - [ ] <code>MAUI/Ionic</code>
+
+  - [x] <code>TypeScript</code>
 
     </td>
     <td>
 
-    - [ ] <code>TypeScript</code>
+    - [ ]  <code>API REST</code>
       
     </td>
     <td>
@@ -177,8 +177,8 @@
 
   <tr>
   <td>
-    
-  - [ ]  <code>API REST</code>
+
+   - [ ] <code>MAUI/Ionic</code>
   
   </td>
   <td>
