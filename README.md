@@ -139,8 +139,8 @@
 
     </td>
     <td>
-      
-    - [ ]  <code>API REST</code>
+
+    - [ ] <code>TypeScript</code>
       
     </td>
     <td>
@@ -178,7 +178,7 @@
   <tr>
   <td>
     
-   - [ ] <code>TypeScript</code>
+  - [ ]  <code>API REST</code>
   
   </td>
   <td>
