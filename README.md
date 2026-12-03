@@ -156,8 +156,8 @@
 
   <tr>
     <td>
-      
-   - [ ] <code>Blazor</code>
+
+   - [ ] <code>MAUI/Ionic</code>
       
    </td>
   <td>
@@ -178,7 +178,7 @@
   <tr>
   <td>
 
-   - [ ] <code>MAUI/Ionic</code>
+  - [ ] <code>Blazor</code>
   
   </td>
   <td>
